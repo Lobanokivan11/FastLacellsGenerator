@@ -134,9 +134,7 @@ if [ -s $MOZ_FILE ] && [ -s $OCI_FILE ] && [ -s $RCO_FILE ]
 then
 
 manage_backup lacells.db
-manage_backup lacells.db.xz
 rm -f lacells.db
-rm -r lacells.db.xz
 
 echo "Generating database"
 
