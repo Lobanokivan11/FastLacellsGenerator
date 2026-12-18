@@ -33,6 +33,7 @@ jobs:
         env:
           TOKEN_OCID: ${{ secrets.TOKEN_OCID }}
         run: |
+          sed -i "s/XXXXXXXXXXXXXX/$TOKEN_OCID/g" config
           sed -i "s/XXXXXXXXXXXXXX/$TOKEN_OCID/g" flg
       - name: generate lacells
         run: bash flg
