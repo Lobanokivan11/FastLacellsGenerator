@@ -7,4 +7,4 @@ Lacells.db is automatically building using github actions
 2. download lacells.db
 3. place ```lacells.db``` to ```/sdcard/Android/data/org.fitchfamily.android.gsmlocation/files/lacells.db```
 
-Note: You need to Install UnifiedNlp from this [link](https://github.com/microg/UnifiedNlp/releases/download/v1.6.8/UnifiedNlp.apk) and integrate it to system via magisk [module](https://github.com/misaka4e21/magisk-unifiednlp-aosp-enabler)
+Note: You need to Install UnifiedNlp from this [link](https://github.com/microg/UnifiedNlp/releases/download/v1.6.8/UnifiedNlp.apk) and integrate it to system via magisk [module](https://github.com/misaka4e21/magisk-unifiednlp-aosp-enabler) or install UnifiedNlp Proxy from this [link](https://github.com/Lobanokivan11/unifiednlp-standalone/releases/download/http/play-services-core-debug_sign.apk) and set ```http://127.0.0.1:4728``` as custom URL on modern MicroG Settings
